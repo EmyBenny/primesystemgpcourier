@@ -1,0 +1,6 @@
+{
+  "name": "Prime System GP Courier",
+  "description": "Prime System GP Courier — Real-time international parcel tracking, air express corridors, live Google Maps routing, WhatsApp live dispatch support, and bonded customs clearance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
